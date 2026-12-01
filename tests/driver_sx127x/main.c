@@ -548,7 +548,7 @@ int init_sx1272_cmd(int argc, char **argv)
 	    }
 
 	    _recv_pid = thread_create(stack, sizeof(stack), THREAD_PRIORITY_MAIN - 1,
-	                              THREAD_CREATE_STACKTEST, _recv_thread, NULL,
+	                              THREAD_CREATE_NO_STACKTEST, _recv_thread, NULL,
 	                              "recv_thread");
 
 	    if (_recv_pid <= KERNEL_PID_UNDEF) {
