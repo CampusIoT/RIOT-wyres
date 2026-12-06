@@ -3,7 +3,7 @@ APPLICATION = test-driver-sx127x
 
 # This has to be the absolute path to the RIOT base directory:
 #RIOTBASE ?= ../../../../RIOT-OS/RIOT
-RIOTBASE ?= ${HOME}/github/RIOT-OS/RIOT
+RIOTBASE ?= ${HOME}/.github/RIOT-OS/RIOT
 
 # Path to my boards
 EXTERNAL_BOARD_DIRS ?= ../../boards
@@ -26,7 +26,7 @@ USEMODULE += $(DRIVER)
 # Fix the problem of the size of the debugging files
 CFLAGS_DBG = 
 
-CFLAGS += -DISR_STACKSIZE=1024U
+CFLAGS += -DISR_STACKSIZE=1024U -std=c23
 #CFLAGS += -DSX127X_STACKSIZE=1024U
 
 
