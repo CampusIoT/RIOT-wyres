@@ -8,6 +8,19 @@ const char LORACHAT_SW[] = "34";
 const bool LORACHAT_IMPLICIT = 0;
 const bool LORACHAT_CRC = 1;
 
+uint16_t bw_const_to_mhz(uint8_t c) {
+    switch(c) {
+        case 0:
+            return 125;
+        case 1:
+            return 250;
+        case 2:
+            return 500;
+        default:
+            return 0;
+    }
+}
+
 int lorachat_setup_cmd(int argc, char **argv)
 {
 
